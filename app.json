@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Aplicativo de Pedidos",
+    "slug": "aplicativo-de-pedidos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#fff7ed"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#fff7ed"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
